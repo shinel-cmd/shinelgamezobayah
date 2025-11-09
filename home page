@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Game Hub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #121212; color: #e0e0e0; font-family: 'Segoe UI', sans-serif; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px rgba(0,0,0,0.5); }
+    .transition-smooth { transition: all 0.3s ease; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="flex justify-between items-center p-4 bg-gray-900">
+    <h1 class="text-2xl font-bold text-white">Game Hub</h1>
+    <input type="text" placeholder="Search..." class="px-3 py-1 rounded bg-gray-800 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+  </header>
+
+  <!-- Categories -->
+  <section class="p-6">
+    <h2 class="text-xl font-semibold mb-4">Categories</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+      <a href="games.html" class="card bg-gray-800 p-4 rounded-lg transition-smooth cursor-pointer hover:bg-gray-700">
+        <h3 class="text-lg font-semibold mb-2">Games</h3>
+        <p>Play your favorite games online</p>
+      </a>
+      <div class="card bg-gray-800 p-4 rounded-lg transition-smooth cursor-pointer hover:bg-gray-700">
+        <h3 class="text-lg font-semibold mb-2">Apps</h3>
+        <p>Use useful apps directly here</p>
+      </div>
+      <div class="card bg-gray-800 p-4 rounded-lg transition-smooth cursor-pointer hover:bg-gray-700">
+        <h3 class="text-lg font-semibold mb-2">Tools</h3>
+        <p>Calculators, converters & more</p>
+      </div>
+      <div class="card bg-gray-800 p-4 rounded-lg transition-smooth cursor-pointer hover:bg-gray-700">
+        <h3 class="text-lg font-semibold mb-2">Favorites</h3>
+        <p>Access your favorite items quickly</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Section -->
+  <section class="p-6">
+    <h2 class="text-xl font-semibold mb-4">Featured</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+      <div class="card bg-gray-800 p-4 rounded-lg transition-smooth cursor-pointer hover:bg-gray-700">
+        <h3 class="font-semibold mb-1">Cool Game 1</h3>
+        <p>Short description of the game</p>
+      </div>
+      <div class="card bg-gray-800 p-4 rounded-lg transition-smooth cursor-pointer hover:bg-gray-700">
+        <h3 class="font-semibold mb-1">Cool App 1</h3>
+        <p>Short description of the app</p>
+      </div>
+      <div class="card bg-gray-800 p-4 rounded-lg transition-smooth cursor-pointer hover:bg-gray-700">
+        <h3 class="font-semibold mb-1">Cool Tool 1</h3>
+        <p>Short description of the tool</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="p-4 mt-auto bg-gray-900 text-center text-gray-400">
+    &copy; 2025 My Game Hub | Made by You | <a href="about.html" class="underline">About</a>
+  </footer>
+
+</body>
+</html>
